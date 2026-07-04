@@ -1,0 +1,8 @@
+{
+  "name": "custom/jwt-sso",
+  "autoload": {
+    "psr-4": {
+      "Custom\\JwtSso\\": "src/"
+    }
+  }
+}

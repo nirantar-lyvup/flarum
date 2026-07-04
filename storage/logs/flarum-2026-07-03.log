@@ -1,0 +1,26 @@
+[2026-07-03 10:09:15] flarum.ERROR: Symfony\Component\Console\Exception\CommandNotFoundException: Command "extension:list" is not defined.
+
+Did you mean one of these?
+    extension:disable
+    extension:enable
+    extensions:sync-abandoned
+    schedule:list in /var/www/html/flarum/vendor/symfony/console/Application.php:720
+Stack trace:
+#0 /var/www/html/flarum/vendor/symfony/console/Application.php(259): Symfony\Component\Console\Application->find()
+#1 /var/www/html/flarum/vendor/symfony/console/Application.php(171): Symfony\Component\Console\Application->doRun()
+#2 /var/www/html/flarum/vendor/flarum/core/src/Console/Server.php(42): Symfony\Component\Console\Application->run()
+#3 /var/www/html/flarum/flarum(24): Flarum\Console\Server->listen()
+#4 {main}  
+[2026-07-03 10:10:14] flarum.ERROR: Symfony\Component\Console\Exception\CommandNotFoundException: Command "extension:list" is not defined.
+
+Did you mean one of these?
+    extension:disable
+    extension:enable
+    extensions:sync-abandoned
+    schedule:list in /var/www/html/flarum/vendor/symfony/console/Application.php:720
+Stack trace:
+#0 /var/www/html/flarum/vendor/symfony/console/Application.php(259): Symfony\Component\Console\Application->find()
+#1 /var/www/html/flarum/vendor/symfony/console/Application.php(171): Symfony\Component\Console\Application->doRun()
+#2 /var/www/html/flarum/vendor/flarum/core/src/Console/Server.php(42): Symfony\Component\Console\Application->run()
+#3 /var/www/html/flarum/flarum(24): Flarum\Console\Server->listen()
+#4 {main}  
